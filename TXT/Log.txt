@@ -1,0 +1,1 @@
+The purpose of this document is, as its called, to log the progress of our project. Logs will be made with each commit, speaking of which I should a git repo for this.

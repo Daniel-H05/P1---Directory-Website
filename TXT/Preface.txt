@@ -1,0 +1,50 @@
+Project Name: Things to Do - Dallas
+ Initial Date: 11/24/25
+ Last Updated: 12/1/25
+
+Purpose: A database of sorts to organize things that I have done or want to do in Dallas. With the intended use of keeping a list of entries for whenever I want to do
+something or introduce a friend to Dallas.
+
+Initial Brain Dump:
+
+    Page Names & Structure
+        Home Page
+        Entry Page
+        Results Page
+        Search Page
+
+
+    Core Functionalities
+        1) A system that allows you to make an entry, rather than having to code each individual page. You submit a new entry. The submission would include things like
+        asking for a picture, aderess, description, notes section, etc. And would organize that information onto a page to then be stored and recalled.
+        2) A search system revolving around tags. With each entry you would attach tags, this is how they are organized and catagorized. For examples, tags could include
+        parameters such as #food, #place, #experience, and be refined even futher. The search system would then function by filtering selected tags against all entries in
+        the database, matches would be returned.
+        3) The storage and recall system.
+
+    Aesthetics, Design, and Further Functionalities
+        Z) A continual navigation bar with a always present tag search. On entry page, application of filters would return to results list.
+        Y) After tag filters are applied a results list populates displaying brief summaries of entry pages before clicking on them further.
+        X) On entry pages, application of filters leads back to results list.
+        1A) The visual aspect of the page of an entry would be styalized around a basic form and simply include stylistic organization such as. Picture at the top on the
+        left with text boxes that wrap around the right and a section aboved the text boxes with the basic information such as loaction, adress, hours, etc. As well as a
+        line displaying the attached tags.
+        1B) The page would link back to 
+
+Introduction
+
+    With the advent of my time spend away from Dallas and frequent returns throught the year due to college, I often find myself creating a list a week before my return
+    to Dallas of things I want to do when Im there. I often do this in order to maximize my time in Dallas doing things rather than waisting it before I have to return
+    to my college town. Ive created a handful of such lists through the past 2 college years and ive been generally successful at marking things off.
+    
+    There is no formal organization to these lists and their just made sporoadically as I get the urge to do more and more in Dallas. As a result I often find myself
+    repeating myself with these lists or even struggling to populate the lists as I have no previous refrence or continuous list to go off of. This is not the only
+    scenario in which I have experienced this issue.
+
+    Wether it be hangoing out with friends in Dallas or introducing visiting friends to what Dallas has to offer, theirs always the sudden issue of being unable to come
+    up with any notion of what there is to do in Dallas. Im unsure as to what this phenomenon is and if there are others who have experienced this. Update, some research
+    using chatGPT has revealed this phenomenon to be a combination of choice overload, time pressue, context-dependent memory, and retrospective recall. In short, you
+    develop a sudden mental block in that instant moment when you're trying to think of things to do because theirs simply too much information about the city already
+    stored within, furthermore you often think of things you wanna do when your not doing or intendning on doing anything. Now that your in a state to do someything your
+    brain isnt cued to think of much because your not in that environment. Stupid. So the problem, you cant keep track of all the things you wanna do and your brain is 
+    still to stupid to function around this
